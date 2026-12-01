@@ -42,6 +42,12 @@ const nextConfig: NextConfig = {
       { source: "/fraud-awareness", destination: "/verification/fraud-impersonation-awareness" },
       { source: "/fraud-impersonation-awareness", destination: "/verification/fraud-impersonation-awareness" },
       { source: "/verification/fraud-awareness", destination: "/verification/fraud-impersonation-awareness" },
+      { source: "/sitemap", destination: "/resources/sitemap" },
+      { source: "/resources-sitemap", destination: "/resources/sitemap" },
+      { source: "/verification-guidance", destination: "/resources/verification-guidance" },
+      { source: "/resources-verification-guidance", destination: "/resources/verification-guidance" },
+      { source: "/stewardship-principles", destination: "/resources/stewardship-principles" },
+      { source: "/resources-stewardship-principles", destination: "/resources/stewardship-principles" },
     ];
   },
   async redirects() {

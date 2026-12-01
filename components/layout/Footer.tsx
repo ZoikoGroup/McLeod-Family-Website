@@ -77,6 +77,24 @@ function SocialIcon({ name }: { name: "linkedin" | "x" }) {
 const ctaCopyByPath: Record<string, string> = {
   "/legal/privacy-notice":
     "Before acting on a sensitive instruction or changed payment detail, independently verify the communication through an official contact route. For legitimate institutional or privacy enquiries, use Contact the Office without sending confidential records.",
+  "/resources/sitemap":
+    "Before acting on a sensitive instruction or changed payment detail, independently verify the communication through an official contact route. For legitimate institutional enquiries, use Contact the Office without sending confidential records.",
+  "/resources-sitemap":
+    "Before acting on a sensitive instruction or changed payment detail, independently verify the communication through an official contact route. For legitimate institutional enquiries, use Contact the Office without sending confidential records.",
+  "/sitemap":
+    "Before acting on a sensitive instruction or changed payment detail, independently verify the communication through an official contact route. For legitimate institutional enquiries, use Contact the Office without sending confidential records.",
+  "/resources/verification-guidance":
+    "Before acting on a sensitive instruction or changed payment detail, independently verify the communication through an official contact route. For legitimate institutional enquiries, use Contact the Office without sending confidential records.",
+  "/resources-verification-guidance":
+    "Before acting on a sensitive instruction or changed payment detail, independently verify the communication through an official contact route. For legitimate institutional enquiries, use Contact the Office without sending confidential records.",
+  "/verification-guidance":
+    "Before acting on a sensitive instruction or changed payment detail, independently verify the communication through an official contact route. For legitimate institutional enquiries, use Contact the Office without sending confidential records.",
+  "/resources/stewardship-principles":
+    "Before acting on a sensitive instruction or changed payment detail, independently verify the communication through an official contact route. For legitimate institutional enquiries, use Contact the Office without sending confidential records.",
+  "/resources-stewardship-principles":
+    "Before acting on a sensitive instruction or changed payment detail, independently verify the communication through an official contact route. For legitimate institutional enquiries, use Contact the Office without sending confidential records.",
+  "/stewardship-principles":
+    "Before acting on a sensitive instruction or changed payment detail, independently verify the communication through an official contact route. For legitimate institutional enquiries, use Contact the Office without sending confidential records.",
 };
 
 export default function Footer({ hideCta: hideCtaProp }: { hideCta?: boolean } = {}) {
