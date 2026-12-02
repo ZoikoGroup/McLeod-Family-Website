@@ -348,7 +348,7 @@ export const navLinks: NavLink[] = [
         },
         {
           label: "Report Suspicious Activity",
-          href: "/verification/report",
+          href: "/report-suspicious-activity",
           icon: "warning",
           description:
             "Report suspicious communications, websites or activity for our immediate review.",
