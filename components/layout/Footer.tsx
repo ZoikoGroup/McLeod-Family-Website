@@ -74,7 +74,12 @@ function SocialIcon({ name }: { name: "linkedin" | "x" }) {
 }
 
 // Pages whose design uses different closing-CTA copy from the default.
-const ctaCopyByPath: Record<string, string> = {
+const ctaHeadingByPath: Record<string, string> = {
+  "/institutional-enquiries": "Verify before you act.",
+  "/contact": "Verify before you act.",
+};
+
+const ctaCopyByPath: Record<string, React.ReactNode> = {
   "/legal/privacy-notice":
     "Before acting on a sensitive instruction or changed payment detail, independently verify the communication through an official contact route. For legitimate institutional or privacy enquiries, use Contact the Office without sending confidential records.",
   "/resources/sitemap":
@@ -95,10 +100,31 @@ const ctaCopyByPath: Record<string, string> = {
     "Before acting on a sensitive instruction or changed payment detail, independently verify the communication through an official contact route. For legitimate institutional enquiries, use Contact the Office without sending confidential records.",
   "/stewardship-principles":
     "Before acting on a sensitive instruction or changed payment detail, independently verify the communication through an official contact route. For legitimate institutional enquiries, use Contact the Office without sending confidential records.",
+  "/verification":
+    "Before acting on a sensitive instruction or changed payment detail, independently verify the communication through an official contact route obtained separately from the message. For legitimate institutional enquiries, use Contact the Office without sending confidential records.",
+  "/official-communication-channels":
+    "Before acting on a sensitive instruction or changed payment detail, independently verify the communication through an official contact route obtained separately from the message. For legitimate institutional enquiries, use Contact the Office without sending confidential records.",
+  "/verification/official-domains":
+    "Before acting on a sensitive instruction or changed payment detail, independently verify the communication through an official contact route obtained separately from the message. For legitimate institutional enquiries, use Contact the Office without sending confidential records.",
+  "/institutional-enquiries": (
+    <>
+      Before acting on a sensitive instruction or changed payment detail, independently
+      <br className="hidden sm:inline" /> verify the communication through an official contact route
+      obtained separately from the message.
+    </>
+  ),
+  "/contact": (
+    <>
+      Before acting on a sensitive instruction or changed payment detail, independently
+      <br className="hidden sm:inline" /> verify the communication through an official contact route
+      obtained separately from the message.
+    </>
+  ),
 };
 
 export default function Footer({ hideCta: hideCtaProp }: { hideCta?: boolean } = {}) {
   const pathname = usePathname();
+  const ctaHeading = pathname ? ctaHeadingByPath[pathname] : undefined;
   const ctaCopy = pathname ? ctaCopyByPath[pathname] : undefined;
   const hideCta =
     hideCtaProp ||
@@ -121,7 +147,12 @@ export default function Footer({ hideCta: hideCtaProp }: { hideCta?: boolean } =
           <div className="relative bg-gradient-to-r from-[#f4f0e8] from-40% to-[#f4f0e8]/40 px-6 py-20 lg:px-14">
             <div className="mx-auto w-full max-w-[1328px]">
               <h2 className="font-serif text-4xl leading-tight text-dune lg:text-5xl lg:leading-[51px]">
-                Verify before you act. Contact through<br className="hidden sm:inline" /> official channels.
+                {ctaHeading ?? (
+                  <>
+                    Verify before you act. Contact through
+                    <br className="hidden sm:inline" /> official channels.
+                  </>
+                )}
               </h2>
               {ctaCopy ? (
                 <p className="pt-4 font-serif text-[17px] sm:text-[18.5px] lg:text-[19.5px] leading-8 text-dune max-w-[1140px]">
