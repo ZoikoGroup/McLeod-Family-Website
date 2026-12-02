@@ -394,10 +394,10 @@ export const footerGroups: FooterGroup[] = [
     items: [
       { label: "Institutional Overview", href: "/the-office/about" },
       { label: "Purpose & Mandate", href: "/the-office/our-purpose-mandate" },
-      { label: "Stewardship Principles", href: "/stewardship/our-stewardship-philosophy" },
-      { label: "Verification Guidance", href: "/verification" },
+      { label: "Stewardship Principles", href: "/resources/stewardship-principles" },
+      { label: "Verification Guidance", href: "/resources/verification-guidance" },
       { label: "Legal Notices", href: "/legal" },
-      { label: "Sitemap", href: "/sitemap" },
+      { label: "Sitemap", href: "/resources/sitemap" },
     ],
   },
   {
